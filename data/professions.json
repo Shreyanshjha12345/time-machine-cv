@@ -1,0 +1,346 @@
+[
+  {
+    "modern": "Software Engineer",
+    "past": "PSU Clerk / Bank Officer",
+    "modernCulture": "Agile sprints, MacBooks, Slack standups, unlimited chai-coffee",
+    "pastCulture": "Government daftar, typewriters, HMT watch, chai break at 11 & 4",
+    "emoji": "💻",
+    "pastEmoji": "🏛️"
+  },
+  {
+    "modern": "UI/UX Designer",
+    "past": "DTP Operator",
+    "modernCulture": "Figma, wireframes, user research, design systems",
+    "pastCulture": "CorelDRAW, PageMaker, wedding cards & visiting cards",
+    "emoji": "🎨",
+    "pastEmoji": "🖨️"
+  },
+  {
+    "modern": "Digital Marketer",
+    "past": "Newspaper Classifieds Sales",
+    "modernCulture": "Google Ads, SEO, Instagram reels, analytics dashboards",
+    "pastCulture": "Selling ad space in Times of India, door-to-door pamphlets",
+    "emoji": "📢",
+    "pastEmoji": "📰"
+  },
+  {
+    "modern": "Zomato/Swiggy Delivery",
+    "past": "Dabbawala / Cycle Messenger",
+    "modernCulture": "GPS tracking, app ratings, insulated bags, EV bikes",
+    "pastCulture": "Local trains, color-coded tiffins, zero errors without tech",
+    "emoji": "🛵",
+    "pastEmoji": "🚲"
+  },
+  {
+    "modern": "Influencer / YouTuber",
+    "past": "Doordarshan Anchor / RJ",
+    "modernCulture": "Ring lights, brand sponsorships, subscriber counts, thumbnails",
+    "pastCulture": "One national channel, script-reading, All India Radio, Buniyaad reruns",
+    "emoji": "📱",
+    "pastEmoji": "📺"
+  },
+  {
+    "modern": "Data Scientist",
+    "past": "Statistician / Ledger Accountant",
+    "modernCulture": "Python, ML models, Jupyter notebooks, GPU clusters",
+    "pastCulture": "Handwritten bahi-khata, Casio calculators, ledger books, abacus",
+    "emoji": "📊",
+    "pastEmoji": "📒"
+  },
+  {
+    "modern": "HR Manager / Talent Acquisition",
+    "past": "Personnel Officer / Establishment Clerk",
+    "modernCulture": "LinkedIn recruiting, company culture, HR tech platforms",
+    "pastCulture": "Maintaining physical attendance registers, PF paperwork",
+    "emoji": "🤝",
+    "pastEmoji": "📋"
+  },
+  {
+    "modern": "Investment Banker / Financial Analyst",
+    "past": "Chartered Accountant / Bank PO",
+    "modernCulture": "Excel models, private equity, 80-hour weeks",
+    "pastCulture": "State Bank desk, ledgers, fixed deposits",
+    "emoji": "💹",
+    "pastEmoji": "🏦"
+  },
+  {
+    "modern": "Supply Chain / Logistics Manager",
+    "past": "Dispatch Clerk / Goods Inspector",
+    "modernCulture": "SAP software, global tracking, real-time dashboards",
+    "pastCulture": "Indian Railways indents, red tape, courier docks",
+    "emoji": "📦",
+    "pastEmoji": "🚂"
+  },
+  {
+    "modern": "Video Editor / Motion Graphics Artist",
+    "past": "Video Cassette Editor / Cable Operator",
+    "modernCulture": "Premiere Pro, After Effects, YouTube",
+    "pastCulture": "Splicing physical tape, Doordarshan scheduling, local cable network",
+    "emoji": "🎬",
+    "pastEmoji": "📼"
+  },
+  {
+    "modern": "Freelancer / Gig Worker",
+    "past": "Freelance Typist / Commission Agent",
+    "modernCulture": "Upwork, Fiverr, digital nomad lifestyle",
+    "pastCulture": "Typewriting resumes at the local court, commission agency on foot",
+    "emoji": "🌐",
+    "pastEmoji": "⌨️"
+  },
+  {
+    "modern": "Customer Success Manager",
+    "past": "Complaint Desk Attendant / Receptionist",
+    "modernCulture": "Zoom calls, ticketing systems, NPS scores",
+    "pastCulture": "Registering written complaints, intercom systems, waiting rooms",
+    "emoji": "🎧",
+    "pastEmoji": "☎️"
+  },
+  {
+    "modern": "E-Commerce Manager",
+    "past": "Kirana Store Manager / Cloth Merchant",
+    "modernCulture": "Shopify, inventory algorithms, digital payments",
+    "pastCulture": "Manual billing, credit ledgers (khata), wholesale markets",
+    "emoji": "🛒",
+    "pastEmoji": "🏪"
+  },
+  {
+    "modern": "Network / Cloud Engineer",
+    "past": "Telephone Lineman / Exchange Operator",
+    "modernCulture": "AWS, routers, serverless architecture",
+    "pastCulture": "Climbing poles, manual patch panels, trunk calls",
+    "emoji": "☁️",
+    "pastEmoji": "📞"
+  },
+  {
+    "modern": "Gym Trainer / Fitness Coach",
+    "past": "Akhada Wrestler / PE Teacher",
+    "modernCulture": "Dumbbells, protein shakes, Instagram reels",
+    "pastCulture": "Mud pits, ghee, traditional Indian wrestling (kushti)",
+    "emoji": "💪",
+    "pastEmoji": "🤼"
+  },
+  {
+    "modern": "Event Manager / Wedding Planner",
+    "past": "Catering Contractor / Tent House Owner",
+    "modernCulture": "Pinterest boards, destination weddings, vendor management",
+    "pastCulture": "Halwai setups, shamianas, word-of-mouth bookings",
+    "emoji": "🎉",
+    "pastEmoji": "⛺"
+  },
+  {
+    "modern": "Graphic Designer",
+    "past": "Signboard Painter / Commercial Artist",
+    "modernCulture": "Adobe Illustrator, vector art, digital canvases",
+    "pastCulture": "Hand-painted hoardings, cinema posters, enamel paints",
+    "emoji": "🖌️",
+    "pastEmoji": "🎭"
+  },
+  {
+    "modern": "Project Manager / Scrum Master",
+    "past": "Section Officer / Supervisor",
+    "modernCulture": "Jira boards, daily stand-ups, agile sprints",
+    "pastCulture": "Moving physical files, peons, strict hierarchies",
+    "emoji": "📌",
+    "pastEmoji": "📂"
+  },
+  {
+    "modern": "Content Writer / Copywriter",
+    "past": "Ad Copywriter / Press Release Writer",
+    "modernCulture": "SEO optimization, ChatGPT, WordPress",
+    "pastCulture": "Typewriters, snail mail, newspaper columns",
+    "emoji": "✍️",
+    "pastEmoji": "🗞️"
+  },
+  {
+    "modern": "Business Analyst",
+    "past": "Operations Executive / Stenographer",
+    "modernCulture": "Power BI, pivot tables, stakeholder meetings",
+    "pastCulture": "Shorthand dictation, carbon copies, filing cabinets",
+    "emoji": "📈",
+    "pastEmoji": "✏️"
+  },
+  {
+    "modern": "Social Media Manager",
+    "past": "PR Executive / Publicity Agent",
+    "modernCulture": "Viral trends, engagement metrics, X and Instagram",
+    "pastCulture": "Press conferences, newspaper relationships, physical press kits",
+    "emoji": "📲",
+    "pastEmoji": "📣"
+  },
+  {
+    "modern": "Medical Representative",
+    "past": "Medical Representative (Old School)",
+    "modernCulture": "Veeva CRM, iPads, doctor appointments",
+    "pastCulture": "Heavy bags of samples, waiting in clinic lobbies, handwritten orders",
+    "emoji": "💊",
+    "pastEmoji": "🧳"
+  },
+  {
+    "modern": "Travel Agent / Tour Operator",
+    "past": "Railway/Flight Booking Agent",
+    "modernCulture": "Skyscanner, online portals, instant e-tickets",
+    "pastCulture": "Standing in queues at railway counters, physical hand-written tickets, booking via telegraph",
+    "emoji": "✈️",
+    "pastEmoji": "🎫"
+  },
+  {
+    "modern": "School Teacher / EdTech Tutor",
+    "past": "School Teacher (Government)",
+    "modernCulture": "Smartboards, Zoom classes, online assessments",
+    "pastCulture": "Blackboard & chalk, caning strictness, red ink marking",
+    "emoji": "👩‍🏫",
+    "pastEmoji": "🏫"
+  },
+  {
+    "modern": "Architect",
+    "past": "Draughtsman / Civil Draftsman",
+    "modernCulture": "AutoCAD, 3D rendering, sustainable design",
+    "pastCulture": "T-squares, tracing paper, set squares, physical blueprints",
+    "emoji": "🏗️",
+    "pastEmoji": "📐"
+  },
+  {
+    "modern": "Therapist / Life Coach",
+    "past": "Family Elder / Astrologer",
+    "modernCulture": "Cognitive behavioral therapy, private clinics, Zoom sessions",
+    "pastCulture": "Advice from grandparents, horoscope matching, community wisdom",
+    "emoji": "🧠",
+    "pastEmoji": "🔮"
+  },
+  {
+    "modern": "Army Officer / Defense Personnel",
+    "past": "Army Officer (Old School)",
+    "modernCulture": "Ghillie suits, night vision, counter-insurgency ops",
+    "pastCulture": "Canvas webbing, 7.62mm SLR rifles, classic regimental traditions",
+    "emoji": "🎖️",
+    "pastEmoji": "⚔️"
+  },
+  {
+    "modern": "IAS / IPS Officer",
+    "past": "ICS / DM / SP (Colonial hangover)",
+    "modernCulture": "Laptops, district e-governance, smart city dashboards",
+    "pastCulture": "Typewriters, red-tape files, heavy stenographer reliance, vintage Jeeps",
+    "emoji": "🏛️",
+    "pastEmoji": "🚔"
+  },
+  {
+    "modern": "Farmer / Agronomist",
+    "past": "Farmer (Pre-Green Revolution)",
+    "modernCulture": "Drip irrigation, Kisan apps, GM seeds, drones",
+    "pastCulture": "Rain-fed farming, bullock carts, mandi middlemen, traditional yields",
+    "emoji": "🌾",
+    "pastEmoji": "🐂"
+  },
+  {
+    "modern": "Pilot / Commercial Aviator",
+    "past": "IAF Pilot / Indian Airlines Captain",
+    "modernCulture": "Fly-by-wire, glass cockpits, ultra-long-haul routes",
+    "pastCulture": "Hand-flying analog dials, Vickers Viscount/Boeing 737-200s, flight engineers",
+    "emoji": "✈️",
+    "pastEmoji": "🛩️"
+  },
+  {
+    "modern": "Doctor / Surgeon",
+    "past": "Government Hospital Doctor",
+    "modernCulture": "Robotic surgery, MRI/CT scans, telemedicine",
+    "pastCulture": "Stethoscopes, basic X-rays, house calls on Vespas, compounders",
+    "emoji": "🩺",
+    "pastEmoji": "🏥"
+  },
+  {
+    "modern": "Lawyer / Corporate Attorney",
+    "past": "Courtroom Advocate / Barrister",
+    "modernCulture": "Due diligence, virtual hearings, M&A contracts",
+    "pastCulture": "Black gown, heavy law books, shouting in courtrooms, typewritten petitions",
+    "emoji": "⚖️",
+    "pastEmoji": "📜"
+  },
+  {
+    "modern": "Nurse / Healthcare Worker",
+    "past": "Nurse / Compounder",
+    "modernCulture": "Digital monitors, specialized ICUs, 12-hour shifts",
+    "pastCulture": "Mercury thermometers, glass IV bottles, white starched uniforms",
+    "emoji": "🏥",
+    "pastEmoji": "💉"
+  },
+  {
+    "modern": "Police Constable / Sub-Inspector",
+    "past": "Police Constable / Havildar",
+    "modernCulture": "Body cameras, PCR vans, cyber crime cells",
+    "pastCulture": "Lathis, wireless radios (walkie-talkies), manned checkpoints",
+    "emoji": "👮",
+    "pastEmoji": "🚨"
+  },
+  {
+    "modern": "Bank Clerk / Teller",
+    "past": "Bank Cashier / Ledger Keeper",
+    "modernCulture": "Core banking, ATMs, digital transactions",
+    "pastCulture": "Huge physical registers, tallying notes by hand, stamp papers, counting machines",
+    "emoji": "🏧",
+    "pastEmoji": "🧮"
+  },
+  {
+    "modern": "Truck / Fleet Operator",
+    "past": "Truck Driver / Transporter",
+    "modernCulture": "GPS tracking, FASTag, fleet management software",
+    "pastCulture": "CB radios, physical maps, cash at tolls, days on the highway",
+    "emoji": "🚛",
+    "pastEmoji": "🗺️"
+  },
+  {
+    "modern": "Chartered Accountant",
+    "past": "Accountant / Munim",
+    "modernCulture": "Tally software, GST portals, direct tax filing",
+    "pastCulture": "Huge ledger books (bahi), abacuses, manual auditing, carrying sacks of files",
+    "emoji": "🧾",
+    "pastEmoji": "📚"
+  },
+  {
+    "modern": "Shopfloor Worker / Factory Operative",
+    "past": "Mill Worker / Factory Labourer",
+    "modernCulture": "Automated assembly lines, safety gear, ISO standards",
+    "pastCulture": "Textile mills, dangerous heavy machinery, trade union strikes",
+    "emoji": "🏭",
+    "pastEmoji": "⚙️"
+  },
+  {
+    "modern": "Journalist / News Anchor",
+    "past": "Print Journalist / Stringer",
+    "modernCulture": "24/7 TV debates, Twitter breaking news, digital media",
+    "pastCulture": "Typewriters, PTI telex machines, evening newspapers, press cards in hats",
+    "emoji": "🎤",
+    "pastEmoji": "📰"
+  },
+  {
+    "modern": "Electrician / Technician",
+    "past": "Electrician / Wireman",
+    "modernCulture": "Multimeters, solar grids, appliance PCBs",
+    "pastCulture": "Cloth-wound wires, fuse wire repairs, minimal safety gear",
+    "emoji": "🔌",
+    "pastEmoji": "💡"
+  },
+  {
+    "modern": "Carpenter / Interior Designer",
+    "past": "Carpenter / Mistri",
+    "modernCulture": "MDF boards, electric drills, modular kitchens, 3D renders",
+    "pastCulture": "Solid teak wood, hand saws, chisels, custom furniture made on-site",
+    "emoji": "🪚",
+    "pastEmoji": "🪵"
+  },
+  {
+    "modern": "Tailor / Fashion Designer",
+    "past": "Darzi / Tailor",
+    "modernCulture": "Machine embroidery, synthetic fabrics, Instagram boutiques",
+    "pastCulture": "Hand-cranked sewing machines, silks, taking measurements at the doorstep",
+    "emoji": "🧵",
+    "pastEmoji": "✂️"
+  },
+  {
+    "modern": "Auto/Taxi Driver",
+    "past": "Auto/Taxi Driver (Kaali-Peeli)",
+    "modernCulture": "Ola/Uber apps, digital meters, AC cabs",
+    "pastCulture": "Bargaining, mechanical meters, Premier Padmini cars, Bajaj autos",
+    "emoji": "🚕",
+    "pastEmoji": "🛺"
+  }
+]

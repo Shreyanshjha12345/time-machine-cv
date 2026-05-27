@@ -1,0 +1,210 @@
+/* ============================================
+   THEME: MODERN (2023) — Dark, Sleek, Glowing
+   ============================================ */
+.theme-modern {
+  --bg-primary: #070b1a;
+  --bg-secondary: #0d1330;
+  --bg-card: rgba(16, 24, 64, 0.85);
+  --bg-card-header: linear-gradient(135deg, #1a2560 0%, #0f1940 100%);
+  --bg-input: rgba(20, 30, 70, 0.7);
+  --bg-controls: rgba(12, 18, 48, 0.6);
+
+  --text-primary: #e8ecff;
+  --text-secondary: #8892b8;
+  --text-accent: #64b5f6;
+  --text-muted: #556085;
+
+  --accent-primary: #4f6df5;
+  --accent-secondary: #7c4dff;
+  --accent-gradient: linear-gradient(135deg, #4f6df5 0%, #7c4dff 50%, #448aff 100%);
+  --accent-glow: 0 0 25px rgba(79, 109, 245, 0.35), 0 0 60px rgba(79, 109, 245, 0.1);
+  --accent-glow-intense: 0 0 30px rgba(79, 109, 245, 0.5), 0 0 80px rgba(124, 77, 255, 0.2);
+
+  --border-color: rgba(79, 109, 245, 0.25);
+  --border-hover: rgba(79, 109, 245, 0.5);
+  --border-radius-sm: 8px;
+  --border-radius-md: 14px;
+  --border-radius-lg: 20px;
+  --card-border: 1px solid var(--border-color);
+  --card-shadow: 0 8px 40px rgba(0, 0, 0, 0.4), var(--accent-glow);
+
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-bold: 700;
+
+  --slider-track: linear-gradient(90deg, #4f6df5, #7c4dff);
+  --slider-thumb: #ffffff;
+  --slider-thumb-shadow: 0 0 12px rgba(79, 109, 245, 0.6);
+
+  --input-border: 1px solid rgba(79, 109, 245, 0.3);
+  --input-focus-border: 1px solid rgba(79, 109, 245, 0.7);
+  --input-shadow: 0 0 0 3px rgba(79, 109, 245, 0.15);
+
+  --divider-color: rgba(79, 109, 245, 0.15);
+  --badge-bg: rgba(79, 109, 245, 0.15);
+  --badge-text: #64b5f6;
+
+  --scanlines: none;
+  --card-title-bar: none;
+  --card-border-style: solid;
+  --title-decoration: none;
+
+  /* ── Animated Gradient Blob Variables ── */
+  --gradient-background-start: rgb(108, 0, 162);
+  --gradient-background-end: rgb(0, 17, 82);
+  --first-color: 18, 113, 255;
+  --second-color: 221, 74, 255;
+  --third-color: 100, 220, 255;
+  --fourth-color: 200, 50, 50;
+  --fifth-color: 180, 180, 50;
+  --pointer-color: 140, 100, 255;
+  --blob-size: 80%;
+  --blending-value: hard-light;
+}
+
+
+/* ============================================
+   THEME: EARLY-TECH (2005) — Web 2.0 Glossy
+   ============================================ */
+.theme-early-tech {
+  --bg-primary: #d5dde8;
+  --bg-secondary: #c5cdd8;
+  --bg-card: #ffffff;
+  --bg-card-header: linear-gradient(180deg, #f8f8fc 0%, #e8eaf0 100%);
+  --bg-input: #ffffff;
+  --bg-controls: rgba(255, 255, 255, 0.75);
+
+  --text-primary: #2c3e50;
+  --text-secondary: #5a6a7a;
+  --text-accent: #e67e00;
+  --text-muted: #8899aa;
+
+  --accent-primary: #f59e0b;
+  --accent-secondary: #ef6c00;
+  --accent-gradient: linear-gradient(180deg, #ffb74d 0%, #f57c00 100%);
+  --accent-glow: none;
+  --accent-glow-intense: none;
+
+  --border-color: #b0b8c4;
+  --border-hover: #f59e0b;
+  --border-radius-sm: 4px;
+  --border-radius-md: 6px;
+  --border-radius-lg: 8px;
+  --card-border: 2px solid #a0a8b4;
+  --card-shadow: 2px 3px 8px rgba(0, 0, 0, 0.18), 0 1px 0 rgba(255, 255, 255, 0.5) inset;
+
+  --font-family: 'Tahoma', 'Verdana', 'Trebuchet MS', sans-serif;
+  --font-mono: 'Lucida Console', 'Courier New', monospace;
+  --font-weight-normal: 400;
+  --font-weight-medium: 400;
+  --font-weight-bold: 700;
+
+  --slider-track: linear-gradient(90deg, #f59e0b, #ef6c00);
+  --slider-thumb: #ffffff;
+  --slider-thumb-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+
+  --input-border: 2px solid #b0b8c4;
+  --input-focus-border: 2px solid #f59e0b;
+  --input-shadow: 0 0 0 2px rgba(245, 158, 11, 0.2);
+
+  --divider-color: #c8d0d8;
+  --badge-bg: rgba(245, 158, 11, 0.12);
+  --badge-text: #e67e00;
+
+  --scanlines: none;
+  --card-title-bar: none;
+  --card-border-style: solid;
+  --title-decoration: none;
+}
+
+
+/* ============================================
+   THEME: RETRO (1995) — Windows 95 / CRT
+   ============================================ */
+.theme-retro {
+  --bg-primary: #008080;
+  --bg-secondary: #006868;
+  --bg-card: #c0c0c0;
+  --bg-card-header: linear-gradient(90deg, #000080 0%, #1084d0 100%);
+  --bg-input: #ffffff;
+  --bg-controls: #c0c0c0;
+
+  --text-primary: #000000;
+  --text-secondary: #333333;
+  --text-accent: #000080;
+  --text-muted: #555555;
+
+  --accent-primary: #000080;
+  --accent-secondary: #800000;
+  --accent-gradient: linear-gradient(180deg, #c0c0c0 0%, #a0a0a0 100%);
+  --accent-glow: none;
+  --accent-glow-intense: none;
+
+  --border-color: #808080;
+  --border-hover: #000080;
+  --border-radius-sm: 0px;
+  --border-radius-md: 0px;
+  --border-radius-lg: 0px;
+  --card-border: 2px outset #ffffff;
+  --card-shadow: none;
+
+  --font-family: 'Courier New', 'Courier', monospace;
+  --font-mono: 'Courier New', monospace;
+  --font-weight-normal: 400;
+  --font-weight-medium: 700;
+  --font-weight-bold: 700;
+
+  --slider-track: linear-gradient(90deg, #808080, #a0a0a0);
+  --slider-thumb: #c0c0c0;
+  --slider-thumb-shadow: none;
+
+  --input-border: 2px inset #ffffff;
+  --input-focus-border: 2px inset #000080;
+  --input-shadow: none;
+
+  --divider-color: #808080;
+  --badge-bg: #000080;
+  --badge-text: #ffffff;
+
+  --scanlines: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0, 0, 0, 0.04) 2px,
+    rgba(0, 0, 0, 0.04) 4px
+  );
+  --card-title-bar: block;
+  --card-border-style: outset;
+  --title-decoration: underline;
+}
+
+
+/* ============================================
+   THEME TRANSITION SMOOTHING
+   ============================================ */
+body,
+.controls-panel,
+.cv-card,
+.cv-card-header,
+.cv-card-body,
+.control-group label,
+.control-group select,
+.control-group input,
+.year-badge,
+.era-label,
+.info-block,
+.salary-display,
+.job-title,
+.app-header h1,
+.app-header p {
+  transition:
+    background-color 0.6s ease,
+    background 0.6s ease,
+    color 0.6s ease,
+    border-color 0.6s ease,
+    border-radius 0.6s ease,
+    box-shadow 0.6s ease,
+    font-family 0.3s ease;
+}
